@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "gid": "1212902956084094",
+      "name": "moc1@gmail.com",
+      "resource_type": "user"
+    },
+    {
+      "gid": "1212902956093996",
+      "name": "mock2@gmail.com",
+      "resource_type": "user"
+    },
+    {
+      "gid": "1212924386476320",
+      "name": "mock5@gmail.com",
+      "resource_type": "user"
+    },
+    {
+      "gid": "1208232477715857",
+      "name": "mock@gmail.com",
+      "resource_type": "user"
+    },
+    {
+      "gid": "1212924372167437",
+      "name": "Eldar Litvinov",
+      "resource_type": "user"
+    },
+    {
+      "gid": "1212902956107267",
+      "name": "mock78@gmail.com",
+      "resource_type": "user"
+    },
+    {
+      "gid": "1212889112016879",
+      "name": "mock21@gmail.com",
+      "resource_type": "user"
+    }
+  ]
+}
